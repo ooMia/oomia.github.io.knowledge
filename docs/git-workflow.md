@@ -38,7 +38,7 @@ exact formatter command, bot implementation, check command와 job composition은
 - 문서/content처럼 formatting 자체가 canonical artifact의 일부라면 normalization과 idempotence verification을 적용할 수 있다.
 - static checks, tests, build, artifact verification, cross-platform matrix는 실제 failure risk에 맞춘다.
 - runner 선택은 security, cost, platform dependency, local capability를 함께 고려한다.
-- self-hosted resource가 필요한 validation과 GitHub-hosted portability validation을 역할에 따라 나눌 수 있다.
+- 특정 platform이나 도구가 필요한 validation과 portability validation은 GitHub-hosted runner에서 역할에 따라 job을 나눌 수 있다.
 - 동일한 고비용 검증을 여러 runner에서 반복하는 것을 기본값으로 삼지 않는다. 추가 matrix는 실제 portability/release risk를 검증할 때 사용한다.
 
 구체 runner label, OS matrix, cache strategy와 command는 owning repository workflow가 현재 source of truth다.
